@@ -1,0 +1,71 @@
+import PackedRows
+import CommonRing97
+namespace DFlat.Cartwheel.Cover
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+set_option Elab.async false
+noncomputable def prepared7155 : PackedRows.Prepared :=
+  ⟨adjRow6208, [[3, 4, 5, 17, 16, 19, 22, 23], [15, 17, 18, 24, 21, 20, 19], [5, 6, 7, 18, 16, 15], [7, 8, 24, 16, 17], [0, 22, 15, 16, 20, 14], [12, 13, 14, 19, 16, 21], [10, 11, 12, 20, 16, 24], [0, 1, 23, 15, 19], [1, 2, 3, 15, 22], [8, 9, 10, 21, 16, 18]], ReverseStar.star_of_parts _ _ checkedRing6208_7026 (by decide +kernel)⟩
+noncomputable def prepared7156 : PackedRows.Prepared :=
+  ⟨adjRow6208, [[23, 22, 19, 16, 17, 5, 4, 3], [19, 20, 21, 24, 18, 17, 15], [15, 16, 18, 7, 6, 5], [17, 16, 24, 8, 7], [14, 20, 16, 15, 22, 0], [21, 16, 19, 14, 13, 12], [24, 16, 20, 12, 11, 10], [19, 15, 23, 1, 0], [22, 15, 3, 2, 1], [18, 16, 21, 10, 9, 8]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6208 orders6208_7026 checkedRing6208_7026) (by decide +kernel)⟩
+noncomputable def prepared7157 : PackedRows.Prepared :=
+  ⟨adjRow6256, [[7, 8, 9, 19, 17, 16, 22, 26], [0, 24, 23, 22, 15, 17, 18], [15, 19, 21, 20, 18, 16], [0, 16, 17, 20, 13, 14], [9, 10, 21, 17, 15], [12, 13, 18, 17, 21], [10, 11, 12, 20, 17, 19], [4, 5, 26, 15, 16, 23], [3, 4, 22, 16, 24, 25], [0, 1, 25, 23, 16], [1, 2, 3, 23, 24], [5, 6, 7, 15, 22]], ReverseStar.star_of_parts _ _ checkedRing6256_7027 (by decide +kernel)⟩
+noncomputable def prepared7158 : PackedRows.Prepared :=
+  ⟨adjRow6256, [[26, 22, 16, 17, 19, 9, 8, 7], [18, 17, 15, 22, 23, 24, 0], [16, 18, 20, 21, 19, 15], [14, 13, 20, 17, 16, 0], [15, 17, 21, 10, 9], [21, 17, 18, 13, 12], [19, 17, 20, 12, 11, 10], [23, 16, 15, 26, 5, 4], [25, 24, 16, 22, 4, 3], [16, 23, 25, 1, 0], [24, 23, 3, 2, 1], [22, 15, 7, 6, 5]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6256 orders6256_7027 checkedRing6256_7027) (by decide +kernel)⟩
+noncomputable def prepared7159 : PackedRows.Prepared :=
+  ⟨adjRow6261, [[0, 20, 19, 18, 17, 16, 21], [10, 11, 12, 23, 21, 15, 17, 22], [7, 8, 22, 16, 15, 18], [6, 7, 17, 15, 19, 25], [15, 20, 26, 24, 25, 18], [0, 1, 26, 19, 15], [0, 15, 16, 23, 14], [8, 9, 10, 16, 17], [12, 13, 14, 21, 16], [3, 4, 25, 19, 26], [4, 5, 6, 18, 19, 24], [1, 2, 3, 24, 19, 20]], ReverseStar.star_of_parts _ _ checkedRing6261_7028 (by decide +kernel)⟩
+noncomputable def prepared7160 : PackedRows.Prepared :=
+  ⟨adjRow6261, [[21, 16, 17, 18, 19, 20, 0], [22, 17, 15, 21, 23, 12, 11, 10], [18, 15, 16, 22, 8, 7], [25, 19, 15, 17, 7, 6], [18, 25, 24, 26, 20, 15], [15, 19, 26, 1, 0], [14, 23, 16, 15, 0], [17, 16, 10, 9, 8], [16, 21, 14, 13, 12], [26, 19, 25, 4, 3], [24, 19, 18, 6, 5, 4], [20, 19, 24, 3, 2, 1]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6261 orders6261_7028 checkedRing6261_7028) (by decide +kernel)⟩
+noncomputable def prepared10813 : PackedRows.Prepared :=
+  ⟨adjRow6210, [[0, 1, 17, 16, 15, 23, 24], [8, 9, 10, 23, 14, 16, 19, 20], [14, 17, 18, 19, 15], [1, 2, 18, 16, 14], [2, 22, 19, 16, 17], [15, 16, 18, 22, 21, 20], [6, 7, 8, 15, 19, 21], [4, 5, 6, 20, 19, 22], [2, 3, 4, 21, 19, 18], [10, 11, 12, 24, 14, 15], [0, 14, 23, 12, 13]], ReverseStar.star_of_parts _ _ checkedRing6210_7029 (by decide +kernel)⟩
+noncomputable def prepared10814 : PackedRows.Prepared :=
+  ⟨adjRow6210, [[24, 23, 15, 16, 17, 1, 0], [20, 19, 16, 14, 23, 10, 9, 8], [15, 19, 18, 17, 14], [14, 16, 18, 2, 1], [17, 16, 19, 22, 2], [20, 21, 22, 18, 16, 15], [21, 19, 15, 8, 7, 6], [22, 19, 20, 6, 5, 4], [18, 19, 21, 4, 3, 2], [15, 14, 24, 12, 11, 10], [13, 12, 23, 14, 0]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6210 orders6210_7029 checkedRing6210_7029) (by decide +kernel)⟩
+noncomputable def prepared10815 : PackedRows.Prepared :=
+  ⟨adjRow6211, [[1, 2, 17, 16, 15, 20, 24], [6, 7, 8, 21, 20, 14, 16, 19], [14, 17, 18, 19, 15], [2, 3, 18, 16, 14], [3, 4, 19, 16, 17], [4, 5, 6, 15, 16, 18], [14, 15, 21, 22, 23, 24], [8, 9, 10, 22, 20, 15], [10, 11, 12, 23, 20, 21], [0, 24, 20, 22, 12, 13], [0, 1, 14, 20, 23]], ReverseStar.star_of_parts _ _ checkedRing6211_7030 (by decide +kernel)⟩
+noncomputable def prepared10816 : PackedRows.Prepared :=
+  ⟨adjRow6211, [[24, 20, 15, 16, 17, 2, 1], [19, 16, 14, 20, 21, 8, 7, 6], [15, 19, 18, 17, 14], [14, 16, 18, 3, 2], [17, 16, 19, 4, 3], [18, 16, 15, 6, 5, 4], [24, 23, 22, 21, 15, 14], [15, 20, 22, 10, 9, 8], [21, 20, 23, 12, 11, 10], [13, 12, 22, 20, 24, 0], [23, 20, 14, 1, 0]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6211 orders6211_7030 checkedRing6211_7030) (by decide +kernel)⟩
+noncomputable def prepared10817 : PackedRows.Prepared :=
+  ⟨adjRow6212, [[15, 16, 19, 20, 21, 22, 23, 24], [2, 3, 4, 17, 16, 14, 24], [14, 15, 17, 18, 19], [4, 5, 18, 16, 15], [5, 6, 19, 16, 17], [6, 7, 20, 14, 16, 18], [7, 8, 9, 21, 14, 19], [9, 10, 22, 14, 20], [10, 11, 12, 23, 14, 21], [0, 24, 14, 22, 12, 13], [0, 1, 2, 15, 14, 23]], ReverseStar.star_of_parts _ _ checkedRing6212_7031 (by decide +kernel)⟩
+noncomputable def prepared10818 : PackedRows.Prepared :=
+  ⟨adjRow6212, [[24, 23, 22, 21, 20, 19, 16, 15], [24, 14, 16, 17, 4, 3, 2], [19, 18, 17, 15, 14], [15, 16, 18, 5, 4], [17, 16, 19, 6, 5], [18, 16, 14, 20, 7, 6], [19, 14, 21, 9, 8, 7], [20, 14, 22, 10, 9], [21, 14, 23, 12, 11, 10], [13, 12, 22, 14, 24, 0], [23, 14, 15, 2, 1, 0]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6212 orders6212_7031 checkedRing6212_7031) (by decide +kernel)⟩
+noncomputable def prepared10819 : PackedRows.Prepared :=
+  ⟨adjRow6214, [[9, 10, 22, 16, 15, 19, 23], [0, 1, 2, 20, 19, 14, 16, 18], [14, 22, 17, 18, 15], [11, 12, 18, 16, 22], [0, 15, 16, 17, 12, 13], [14, 15, 20, 21, 24, 23], [2, 3, 4, 21, 19, 15], [4, 5, 6, 24, 19, 20], [10, 11, 17, 16, 14], [7, 8, 9, 14, 19, 24], [6, 7, 23, 19, 21]], ReverseStar.star_of_parts _ _ checkedRing6214_7032 (by decide +kernel)⟩
+noncomputable def prepared10820 : PackedRows.Prepared :=
+  ⟨adjRow6214, [[23, 19, 15, 16, 22, 10, 9], [18, 16, 14, 19, 20, 2, 1, 0], [15, 18, 17, 22, 14], [22, 16, 18, 12, 11], [13, 12, 17, 16, 15, 0], [23, 24, 21, 20, 15, 14], [15, 19, 21, 4, 3, 2], [20, 19, 24, 6, 5, 4], [14, 16, 17, 11, 10], [24, 19, 14, 9, 8, 7], [21, 19, 23, 7, 6]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6214 orders6214_7032 checkedRing6214_7032) (by decide +kernel)⟩
+noncomputable def prepared10821 : PackedRows.Prepared :=
+  ⟨adjRow6215, [[23, 15, 17, 18, 16, 24, 13, 0], [3, 22, 17, 14, 23, 2], [10, 11, 24, 14, 18, 20, 9], [15, 22, 21, 19, 18, 14], [17, 19, 20, 16, 14], [20, 18, 17, 21, 7], [8, 9, 16, 18, 19, 7], [6, 7, 19, 17, 22, 5], [4, 5, 21, 17, 15, 3], [1, 2, 15, 14, 0], [12, 13, 14, 16, 11]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6215 orders6215_7033 checkedRing6215_7033) (by decide +kernel)⟩
+noncomputable def prepared10822 : PackedRows.Prepared :=
+  ⟨adjRow6215, [[0, 13, 24, 16, 18, 17, 15, 23], [2, 23, 14, 17, 22, 3], [9, 20, 18, 14, 24, 11, 10], [14, 18, 19, 21, 22, 15], [14, 16, 20, 19, 17], [7, 21, 17, 18, 20], [7, 19, 18, 16, 9, 8], [5, 22, 17, 19, 7, 6], [3, 15, 17, 21, 5, 4], [0, 14, 15, 2, 1], [11, 16, 14, 13, 12]], ReverseStar.star_of_parts _ _ checkedRing6215_7033 (by decide +kernel)⟩
+noncomputable def prepared10823 : PackedRows.Prepared :=
+  ⟨adjRow6216, [[15, 17, 16, 18, 19, 22, 20, 21], [10, 11, 12, 23, 17, 14, 21], [2, 3, 18, 14, 17, 24], [14, 15, 23, 24, 16], [3, 4, 19, 14, 16], [4, 5, 22, 14, 18], [7, 8, 21, 14, 22], [8, 9, 10, 15, 14, 20], [5, 6, 7, 20, 14, 19], [0, 24, 17, 15, 12, 13], [0, 1, 2, 16, 17, 23]], ReverseStar.star_of_parts _ _ checkedRing6216_7034 (by decide +kernel)⟩
+noncomputable def prepared10824 : PackedRows.Prepared :=
+  ⟨adjRow6216, [[21, 20, 22, 19, 18, 16, 17, 15], [21, 14, 17, 23, 12, 11, 10], [24, 17, 14, 18, 3, 2], [16, 24, 23, 15, 14], [16, 14, 19, 4, 3], [18, 14, 22, 5, 4], [22, 14, 21, 8, 7], [20, 14, 15, 10, 9, 8], [19, 14, 20, 7, 6, 5], [13, 12, 15, 17, 24, 0], [23, 17, 16, 2, 1, 0]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6216 orders6216_7034 checkedRing6216_7034) (by decide +kernel)⟩
+noncomputable def prepared10825 : PackedRows.Prepared :=
+  ⟨adjRow6217, [[15, 17, 16, 19, 21, 22, 20, 18], [10, 11, 12, 23, 17, 14, 18], [1, 2, 19, 14, 17, 24], [14, 15, 23, 24, 16], [8, 9, 10, 15, 14, 20], [2, 3, 4, 21, 14, 16], [7, 8, 18, 14, 22], [4, 5, 22, 14, 19], [5, 6, 7, 20, 14, 21], [0, 24, 17, 15, 12, 13], [0, 1, 16, 17, 23]], ReverseStar.star_of_parts _ _ checkedRing6217_7035 (by decide +kernel)⟩
+noncomputable def prepared10826 : PackedRows.Prepared :=
+  ⟨adjRow6217, [[18, 20, 22, 21, 19, 16, 17, 15], [18, 14, 17, 23, 12, 11, 10], [24, 17, 14, 19, 2, 1], [16, 24, 23, 15, 14], [20, 14, 15, 10, 9, 8], [16, 14, 21, 4, 3, 2], [22, 14, 18, 8, 7], [19, 14, 22, 5, 4], [21, 14, 20, 7, 6, 5], [13, 12, 15, 17, 24, 0], [23, 17, 16, 1, 0]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6217 orders6217_7035 checkedRing6217_7035) (by decide +kernel)⟩
+noncomputable def prepared10827 : PackedRows.Prepared :=
+  ⟨adjRow6218, [[15, 17, 16, 19, 21, 22, 20, 18], [11, 12, 23, 17, 14, 18], [1, 2, 3, 19, 14, 17, 24], [14, 15, 23, 24, 16], [9, 10, 11, 15, 14, 20], [3, 4, 5, 21, 14, 16], [8, 9, 18, 14, 22], [5, 6, 22, 14, 19], [6, 7, 8, 20, 14, 21], [0, 24, 17, 15, 12, 13], [0, 1, 16, 17, 23]], ReverseStar.star_of_parts _ _ checkedRing6218_7036 (by decide +kernel)⟩
+noncomputable def prepared10828 : PackedRows.Prepared :=
+  ⟨adjRow6218, [[18, 20, 22, 21, 19, 16, 17, 15], [18, 14, 17, 23, 12, 11], [24, 17, 14, 19, 3, 2, 1], [16, 24, 23, 15, 14], [20, 14, 15, 11, 10, 9], [16, 14, 21, 5, 4, 3], [22, 14, 18, 9, 8], [19, 14, 22, 6, 5], [21, 14, 20, 8, 7, 6], [13, 12, 15, 17, 24, 0], [23, 17, 16, 1, 0]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6218 orders6218_7036 checkedRing6218_7036) (by decide +kernel)⟩
+noncomputable def prepared10829 : PackedRows.Prepared :=
+  ⟨adjRow6219, [[15, 16, 19, 20, 21, 22, 23, 24], [2, 3, 4, 17, 16, 14, 24], [14, 15, 17, 18, 19], [4, 5, 18, 16, 15], [5, 6, 19, 16, 17], [6, 7, 20, 14, 16, 18], [7, 8, 21, 14, 19], [8, 9, 10, 22, 14, 20], [10, 11, 12, 23, 14, 21], [0, 24, 14, 22, 12, 13], [0, 1, 2, 15, 14, 23]], ReverseStar.star_of_parts _ _ checkedRing6219_7037 (by decide +kernel)⟩
+noncomputable def prepared10830 : PackedRows.Prepared :=
+  ⟨adjRow6219, [[24, 23, 22, 21, 20, 19, 16, 15], [24, 14, 16, 17, 4, 3, 2], [19, 18, 17, 15, 14], [15, 16, 18, 5, 4], [17, 16, 19, 6, 5], [18, 16, 14, 20, 7, 6], [19, 14, 21, 8, 7], [20, 14, 22, 10, 9, 8], [21, 14, 23, 12, 11, 10], [13, 12, 22, 14, 24, 0], [23, 14, 15, 2, 1, 0]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6219 orders6219_7037 checkedRing6219_7037) (by decide +kernel)⟩
+noncomputable def prepared10831 : PackedRows.Prepared :=
+  ⟨adjRow6220, [[9, 10, 11, 18, 15, 17, 16, 23], [0, 24, 17, 14, 18, 13], [14, 17, 19, 20, 21, 22, 23], [14, 15, 24, 19, 16], [11, 12, 13, 15, 14], [2, 20, 16, 17, 24], [2, 3, 21, 16, 19], [3, 4, 5, 22, 16, 20], [5, 6, 7, 23, 16, 21], [7, 8, 9, 14, 16, 22], [0, 1, 2, 19, 17, 15]], ReverseStar.star_of_parts _ _ checkedRing6220_7038 (by decide +kernel)⟩
+noncomputable def prepared10832 : PackedRows.Prepared :=
+  ⟨adjRow6220, [[23, 16, 17, 15, 18, 11, 10, 9], [13, 18, 14, 17, 24, 0], [23, 22, 21, 20, 19, 17, 14], [16, 19, 24, 15, 14], [14, 15, 13, 12, 11], [24, 17, 16, 20, 2], [19, 16, 21, 3, 2], [20, 16, 22, 5, 4, 3], [21, 16, 23, 7, 6, 5], [22, 16, 14, 9, 8, 7], [15, 17, 19, 2, 1, 0]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6220 orders6220_7038 checkedRing6220_7038) (by decide +kernel)⟩
+noncomputable def prepared10833 : PackedRows.Prepared :=
+  ⟨adjRow6221, [[3, 4, 5, 17, 16, 15, 19, 18], [14, 16, 20, 23, 19], [14, 17, 21, 20, 15], [5, 6, 7, 21, 16, 14], [1, 2, 3, 14, 19, 22], [11, 24, 22, 18, 14, 15, 23], [9, 23, 15, 16, 21], [7, 8, 9, 20, 16, 17], [0, 1, 18, 19, 24, 13], [9, 10, 11, 19, 15, 20], [11, 12, 13, 22, 19]], ReverseStar.star_of_parts _ _ checkedRing6221_7039 (by decide +kernel)⟩
+noncomputable def prepared10834 : PackedRows.Prepared :=
+  ⟨adjRow6221, [[18, 19, 15, 16, 17, 5, 4, 3], [19, 23, 20, 16, 14], [15, 20, 21, 17, 14], [14, 16, 21, 7, 6, 5], [22, 19, 14, 3, 2, 1], [23, 15, 14, 18, 22, 24, 11], [21, 16, 15, 23, 9], [17, 16, 20, 9, 8, 7], [13, 24, 19, 18, 1, 0], [20, 15, 19, 11, 10, 9], [19, 22, 13, 12, 11]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6221 orders6221_7039 checkedRing6221_7039) (by decide +kernel)⟩
+noncomputable def prepared10835 : PackedRows.Prepared :=
+  ⟨adjRow6222, [[8, 9, 10, 18, 19, 15, 16, 17], [14, 19, 23, 20, 16], [14, 15, 20, 21, 17], [6, 7, 8, 14, 16, 21], [10, 11, 24, 22, 19, 14], [1, 2, 23, 15, 14, 18, 22], [4, 21, 16, 15, 23], [4, 5, 6, 17, 16, 20], [0, 1, 19, 18, 24, 13], [2, 3, 4, 20, 15, 19], [11, 12, 13, 22, 18]], ReverseStar.star_of_parts _ _ checkedRing6222_7040 (by decide +kernel)⟩
+noncomputable def prepared10836 : PackedRows.Prepared :=
+  ⟨adjRow6222, [[17, 16, 15, 19, 18, 10, 9, 8], [16, 20, 23, 19, 14], [17, 21, 20, 15, 14], [21, 16, 14, 8, 7, 6], [14, 19, 22, 24, 11, 10], [22, 18, 14, 15, 23, 2, 1], [23, 15, 16, 21, 4], [20, 16, 17, 6, 5, 4], [13, 24, 18, 19, 1, 0], [19, 15, 20, 4, 3, 2], [18, 22, 13, 12, 11]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6222 orders6222_7040 checkedRing6222_7040) (by decide +kernel)⟩
+noncomputable def prepared10837 : PackedRows.Prepared :=
+  ⟨adjRow6223, [[15, 16, 19, 20, 21, 22, 23, 24], [2, 3, 4, 17, 16, 14, 24], [14, 15, 17, 18, 19], [4, 5, 18, 16, 15], [5, 6, 19, 16, 17], [6, 7, 20, 14, 16, 18], [7, 8, 9, 21, 14, 19], [9, 10, 11, 22, 14, 20], [11, 12, 13, 23, 14, 21], [0, 24, 14, 22, 13], [0, 1, 2, 15, 14, 23]], ReverseStar.star_of_parts _ _ checkedRing6223_7041 (by decide +kernel)⟩
+noncomputable def prepared10838 : PackedRows.Prepared :=
+  ⟨adjRow6223, [[24, 23, 22, 21, 20, 19, 16, 15], [24, 14, 16, 17, 4, 3, 2], [19, 18, 17, 15, 14], [15, 16, 18, 5, 4], [17, 16, 19, 6, 5], [18, 16, 14, 20, 7, 6], [19, 14, 21, 9, 8, 7], [20, 14, 22, 11, 10, 9], [21, 14, 23, 13, 12, 11], [13, 22, 14, 24, 0], [23, 14, 15, 2, 1, 0]], ReverseStar.star_of_parts _ _ (ReverseStar.reflected_ring adjRow6223 orders6223_7041 checkedRing6223_7041) (by decide +kernel)⟩
+end DFlat.Cartwheel.Cover

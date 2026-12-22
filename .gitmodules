@@ -1,0 +1,4 @@
+[submodule "GraphMinor"]
+	path = GraphMinor
+	url = https://github.com/mahdi-jfri/GraphMinor.git
+	shallow = true

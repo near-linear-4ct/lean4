@@ -1,0 +1,121 @@
+import ReverseStar
+import AdjProbeRows66
+namespace DFlat.Cartwheel.Cover
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+set_option Elab.async false
+noncomputable def orders4224_5204 : Rules.Star.Rows := [[15, 16, 17, 18, 19, 20, 21], [11, 16, 14, 21, 23], [9, 17, 14, 15, 11, 10], [8, 22, 18, 14, 16, 9], [4, 19, 14, 17, 22, 6, 5], [2, 20, 14, 18, 4, 3], [1, 21, 14, 19, 2], [0, 13, 23, 15, 14, 20, 1], [6, 18, 17, 8, 7], [11, 15, 21, 13, 12]]
+theorem checkedRing4224_5204 : ReverseStar.ringCheck adjRow4224 orders4224_5204 = true := by decide +kernel
+noncomputable def orders4225_5205 : Rules.Star.Rows := [[15, 17, 16, 19, 20, 21, 18], [0, 1, 2, 17, 14, 18, 22], [3, 4, 19, 14, 17], [2, 3, 16, 14, 15], [9, 10, 23, 22, 15, 14, 21], [4, 5, 20, 14, 16], [5, 6, 7, 21, 14, 19], [7, 8, 9, 18, 14, 20], [0, 15, 18, 23, 12, 13], [10, 11, 12, 22, 18]]
+theorem checkedRing4225_5205 : ReverseStar.ringCheck adjRow4225 orders4225_5205 = true := by decide +kernel
+noncomputable def orders4226_5206 : Rules.Star.Rows := [[6, 7, 19, 15, 16, 17, 18], [14, 19, 22, 20, 16], [0, 1, 17, 14, 15, 20, 13], [1, 2, 21, 18, 14, 16], [4, 5, 6, 14, 17, 21], [7, 8, 9, 23, 22, 15, 14], [12, 13, 16, 15, 22], [2, 3, 4, 18, 17], [11, 12, 20, 15, 19, 23], [9, 10, 11, 22, 19]]
+theorem checkedRing4226_5206 : ReverseStar.ringCheck adjRow4226 orders4226_5206 = true := by decide +kernel
+noncomputable def orders4227_5207 : Rules.Star.Rows := [[8, 9, 16, 20, 19, 18, 17], [9, 10, 22, 20, 15], [6, 7, 8, 15, 18], [4, 5, 6, 17, 15, 19, 21], [1, 2, 21, 18, 15, 20], [1, 19, 15, 16, 22, 24, 23], [2, 3, 4, 18, 19], [10, 11, 12, 24, 20, 16], [0, 1, 20, 24, 14], [12, 13, 14, 23, 20, 22]]
+theorem checkedRing4227_5207 : ReverseStar.ringCheck adjRow4227 orders4227_5207 = true := by decide +kernel
+noncomputable def orders4228_5208 : Rules.Star.Rows := [[7, 8, 23, 22, 16, 24, 18], [3, 4, 24, 15, 22, 17, 19], [11, 12, 13, 20, 19, 16, 22], [5, 6, 7, 15, 24], [2, 3, 16, 17, 20, 21], [0, 21, 19, 17, 13, 14], [0, 1, 2, 19, 20], [10, 11, 17, 16, 15, 23], [8, 9, 10, 22, 15], [4, 5, 18, 15, 16]]
+theorem checkedRing4228_5208 : ReverseStar.ringCheck adjRow4228 orders4228_5208 = true := by decide +kernel
+noncomputable def orders4229_5209 : Rules.Star.Rows := [[1, 2, 3, 21, 20, 16], [0, 1, 15, 20, 14], [11, 19, 20, 21, 22, 23, 18], [9, 10, 11, 17, 23], [11, 12, 24, 20, 17], [14, 16, 15, 21, 17, 19, 24], [3, 4, 5, 22, 17, 20, 15], [5, 6, 7, 23, 17, 21], [7, 8, 9, 18, 17, 22], [12, 13, 14, 20, 19]]
+theorem checkedRing4229_5209 : ReverseStar.ringCheck adjRow4229 orders4229_5209 = true := by decide +kernel
+noncomputable def orders4230_5210 : Rules.Star.Rows := [[2, 3, 18, 17, 16, 20, 19], [8, 9, 20, 15, 17], [6, 7, 8, 16, 15, 18, 21], [3, 4, 21, 17, 15], [1, 2, 15, 20, 22, 24, 23], [9, 10, 22, 19, 15, 16], [4, 5, 6, 17, 18], [10, 11, 12, 24, 19, 20], [0, 1, 19, 24, 14], [12, 13, 14, 23, 19, 22]]
+theorem checkedRing4230_5210 : ReverseStar.ringCheck adjRow4230 orders4230_5210 = true := by decide +kernel
+noncomputable def orders4231_5211 : Rules.Star.Rows := [[7, 8, 9, 19, 18, 17, 16], [5, 6, 7, 15, 17, 20], [3, 20, 16, 15, 18, 21, 23], [13, 14, 21, 17, 15, 19, 22], [9, 10, 24, 22, 18, 15], [3, 4, 5, 16, 17], [0, 1, 23, 17, 18, 14], [12, 13, 18, 19, 24], [1, 2, 3, 17, 21], [10, 11, 12, 22, 19]]
+theorem checkedRing4231_5211 : ReverseStar.ringCheck adjRow4231 orders4231_5211 = true := by decide +kernel
+noncomputable def orders4232_5212 : Rules.Star.Rows := [[7, 8, 20, 19, 18, 17, 16], [5, 6, 7, 15, 17], [4, 5, 16, 15, 18, 21], [1, 2, 21, 17, 15, 19, 22], [12, 24, 22, 18, 15, 20, 23], [8, 9, 10, 23, 19, 15], [2, 3, 4, 17, 18], [0, 1, 18, 19, 24, 14], [10, 11, 12, 19, 20], [12, 13, 14, 22, 19]]
+theorem checkedRing4232_5212 : ReverseStar.ringCheck adjRow4232 orders4232_5212 = true := by decide +kernel
+noncomputable def orders4233_5213 : Rules.Star.Rows := [[3, 4, 18, 17, 16, 20, 19], [9, 10, 20, 15, 17], [8, 9, 16, 15, 18, 21], [4, 5, 6, 21, 17, 15], [1, 2, 3, 15, 20, 22, 23], [10, 11, 24, 22, 19, 15, 16], [6, 7, 8, 17, 18], [13, 14, 23, 19, 20, 24], [0, 1, 19, 22, 14], [11, 12, 13, 22, 20]]
+theorem checkedRing4233_5213 : ReverseStar.ringCheck adjRow4233 orders4233_5213 = true := by decide +kernel
+noncomputable def orders4234_5214 : Rules.Star.Rows := [[14, 17, 16, 18, 15, 22, 21], [3, 4, 5, 17, 13, 21, 23], [9, 10, 11, 22, 13, 18, 19], [6, 7, 20, 18, 13, 17], [5, 6, 16, 13, 14], [13, 16, 20, 19, 15], [8, 9, 15, 18, 20], [7, 8, 19, 18, 16], [0, 1, 23, 14, 13, 22], [0, 21, 13, 15, 11, 12], [1, 2, 3, 14, 21]]
+theorem checkedRing4234_5214 : ReverseStar.ringCheck adjRow4234 orders4234_5214 = true := by decide +kernel
+noncomputable def orders4236_5215 : Rules.Star.Rows := [[4, 5, 6, 23, 17, 14, 16], [13, 17, 18, 19, 20, 15, 16], [0, 1, 2, 16, 14, 20, 22], [2, 3, 4, 13, 14, 15], [8, 9, 18, 14, 13, 23], [9, 10, 19, 14, 17], [10, 21, 20, 14, 18], [14, 19, 21, 22, 15], [10, 11, 22, 20, 19], [0, 15, 20, 21, 11, 12], [6, 7, 8, 17, 13]]
+theorem checkedRing4236_5215 : ReverseStar.ringCheck adjRow4236 orders4236_5215 = true := by decide +kernel
+noncomputable def orders4237_5216 : Rules.Star.Rows := [[4, 5, 6, 15, 16, 14, 21], [13, 16, 17, 20, 23, 22, 21], [6, 7, 8, 19, 18, 16, 13], [13, 15, 18, 17, 14], [10, 20, 14, 16, 18], [10, 17, 16, 15, 19], [8, 9, 10, 18, 15], [10, 11, 23, 14, 17], [2, 3, 4, 13, 14, 22], [0, 1, 2, 21, 14, 23], [0, 22, 14, 20, 11, 12]]
+theorem checkedRing4237_5216 : ReverseStar.ringCheck adjRow4237 orders4237_5216 = true := by decide +kernel
+noncomputable def orders4238_5217 : Rules.Star.Rows := [[5, 15, 20, 19, 18, 17, 16], [3, 20, 14, 5, 4], [5, 14, 17, 21, 7, 6], [14, 18, 22, 21, 16], [9, 22, 17, 14, 19, 11, 10], [11, 18, 14, 20, 23, 24], [1, 23, 19, 14, 15, 3, 2], [7, 16, 17, 22, 8], [8, 21, 17, 18, 9], [0, 13, 24, 19, 20, 1], [11, 19, 23, 13, 12]]
+theorem checkedRing4238_5217 : ReverseStar.ringCheck adjRow4238 orders4238_5217 = true := by decide +kernel
+noncomputable def orders4239_5218 : Rules.Star.Rows := [[12, 13, 22, 16, 15, 17, 18], [4, 5, 21, 20, 17, 14, 16], [3, 4, 15, 14, 22, 23, 24], [14, 15, 20, 19, 18], [10, 11, 12, 14, 17, 19], [8, 9, 10, 18, 17, 20], [7, 8, 19, 17, 15, 21], [5, 6, 7, 20, 15], [0, 23, 16, 14, 13], [0, 1, 24, 16, 22], [1, 2, 3, 16, 23]]
+theorem checkedRing4239_5218 : ReverseStar.ringCheck adjRow4239 orders4239_5218 = true := by decide +kernel
+noncomputable def orders4241_5219 : Rules.Star.Rows := [[6, 7, 8, 19, 17, 15, 16], [0, 22, 16, 14, 17, 20, 21], [5, 6, 14, 15, 22, 23, 24], [14, 19, 18, 20, 15], [10, 11, 20, 17, 19], [8, 9, 10, 18, 17, 14], [11, 12, 21, 15, 17, 18], [0, 15, 20, 12, 13], [0, 1, 23, 16, 15], [1, 2, 3, 24, 16, 22], [3, 4, 5, 16, 23]]
+theorem checkedRing4241_5219 : ReverseStar.ringCheck adjRow4241 orders4241_5219 = true := by decide +kernel
+noncomputable def orders4243_5220 : Rules.Star.Rows := [[7, 8, 19, 18, 17, 16, 15], [5, 6, 7, 14, 16], [3, 4, 5, 15, 14, 17], [3, 16, 14, 18, 20, 23, 22], [14, 19, 21, 20, 17], [8, 9, 10, 24, 21, 18, 14], [13, 23, 17, 18, 21], [12, 13, 20, 18, 19, 24], [1, 2, 3, 17, 23], [0, 1, 22, 17, 20, 13], [10, 11, 12, 21, 19]]
+theorem checkedRing4243_5220 : ReverseStar.ringCheck adjRow4243 orders4243_5220 = true := by decide +kernel
+noncomputable def orders4244_5221 : Rules.Star.Rows := [[4, 5, 23, 15, 17, 16, 24], [14, 23, 22, 21, 20, 19, 17], [0, 1, 2, 24, 14, 17, 18], [12, 18, 16, 14, 15, 19], [0, 16, 17, 12, 13], [11, 12, 17, 15, 20], [10, 11, 19, 15, 21], [8, 9, 10, 20, 15, 22], [7, 8, 21, 15, 23], [5, 6, 7, 22, 15, 14], [2, 3, 4, 14, 16]]
+theorem checkedRing4244_5221 : ReverseStar.ringCheck adjRow4244 orders4244_5221 = true := by decide +kernel
+noncomputable def orders4245_5222 : Rules.Star.Rows := [[2, 3, 4, 17, 16, 15, 18], [14, 16, 19, 21, 18], [9, 19, 15, 14, 17, 20, 22], [4, 5, 20, 16, 14], [1, 2, 14, 15, 21, 24, 23], [9, 10, 21, 15, 16], [5, 6, 7, 22, 16, 17], [10, 11, 24, 18, 15, 19], [7, 8, 9, 16, 20], [0, 1, 18, 24, 13], [11, 12, 13, 23, 18, 21]]
+theorem checkedRing4245_5222 : ReverseStar.ringCheck adjRow4245 orders4245_5222 = true := by decide +kernel
+noncomputable def orders4246_5223 : Rules.Star.Rows := [[8, 9, 10, 18, 17, 16, 15], [8, 14, 16, 20, 19], [3, 4, 20, 15, 14, 17, 21], [14, 18, 22, 21, 16], [10, 11, 24, 23, 22, 17, 14], [6, 7, 8, 15, 20], [4, 5, 6, 19, 15, 16], [2, 3, 16, 17, 22], [1, 2, 21, 17, 18, 23], [0, 1, 22, 18, 24, 13], [11, 12, 13, 23, 18]]
+theorem checkedRing4246_5223 : ReverseStar.ringCheck adjRow4246 orders4246_5223 = true := by decide +kernel
+noncomputable def orders4247_5224 : Rules.Star.Rows := [[6, 7, 17, 18, 19, 15, 16], [1, 20, 16, 14, 19], [5, 6, 14, 15, 20, 23], [7, 8, 9, 24, 21, 18, 14], [14, 17, 21, 22, 19], [0, 1, 15, 14, 18, 22, 13], [1, 2, 3, 23, 16, 15], [11, 12, 22, 18, 17, 24], [12, 13, 19, 18, 21], [3, 4, 5, 16, 20], [9, 10, 11, 21, 17]]
+theorem checkedRing4247_5224 : ReverseStar.ringCheck adjRow4247 orders4247_5224 = true := by decide +kernel
+noncomputable def orders4249_5225 : Rules.Star.Rows := [[0, 1, 24, 19, 17, 15, 21], [12, 21, 14, 17, 16, 22, 23], [6, 7, 8, 22, 15, 17, 18], [14, 19, 20, 18, 16, 15], [4, 5, 6, 16, 17, 20], [3, 20, 17, 14, 24], [3, 4, 18, 17, 19], [0, 14, 15, 12, 13], [8, 9, 10, 23, 15, 16], [10, 11, 12, 15, 22], [1, 2, 3, 19, 14]]
+theorem checkedRing4249_5225 : ReverseStar.ringCheck adjRow4249 orders4249_5225 = true := by decide +kernel
+noncomputable def orders4250_5226 : Rules.Star.Rows := [[0, 17, 16, 15, 18, 21, 22], [6, 7, 8, 20, 18, 14, 16], [6, 15, 14, 17, 23, 24], [0, 1, 2, 23, 16, 14], [14, 15, 20, 19, 21], [9, 10, 21, 18, 20], [8, 9, 19, 18, 15], [10, 11, 12, 22, 14, 18, 19], [0, 14, 21, 12, 13], [2, 3, 4, 24, 16, 17], [4, 5, 6, 16, 23]]
+theorem checkedRing4250_5226 : ReverseStar.ringCheck adjRow4250 orders4250_5226 = true := by decide +kernel
+noncomputable def orders4251_5227 : Rules.Star.Rows := [[9, 10, 19, 18, 16, 15, 17], [6, 7, 17, 14, 16, 22, 23], [0, 1, 22, 15, 14, 18, 21], [7, 8, 9, 14, 15], [14, 19, 20, 21, 16], [10, 11, 20, 18, 14], [11, 12, 21, 18, 19], [0, 16, 18, 20, 12, 13], [1, 2, 24, 23, 15, 16], [4, 5, 6, 15, 22, 24], [2, 3, 4, 23, 22]]
+theorem checkedRing4251_5227 : ReverseStar.ringCheck adjRow4251 orders4251_5227 = true := by decide +kernel
+noncomputable def orders4252_5228 : Rules.Star.Rows := [[3, 18, 17, 16, 15, 20, 19], [14, 16, 21, 23, 20], [9, 21, 15, 14, 17, 10], [10, 16, 14, 18, 22, 24, 11], [1, 22, 17, 14, 3, 2], [3, 14, 20, 5, 4], [5, 19, 14, 15, 23, 7, 6], [8, 23, 15, 16, 9], [0, 13, 24, 17, 18, 1], [7, 20, 15, 21, 8], [11, 17, 22, 13, 12]]
+theorem checkedRing4252_5228 : ReverseStar.ringCheck adjRow4252 orders4252_5228 = true := by decide +kernel
+noncomputable def orders4253_5229 : Rules.Star.Rows := [[4, 5, 19, 18, 17, 16, 15], [3, 4, 14, 16, 20], [12, 13, 23, 20, 15, 14, 17], [11, 12, 16, 14, 18, 21], [14, 19, 22, 21, 17], [5, 6, 7, 24, 22, 18, 14], [1, 2, 3, 15, 16, 23], [10, 11, 17, 18, 22], [9, 10, 21, 18, 19, 24], [0, 1, 20, 16, 13], [7, 8, 9, 22, 19]]
+theorem checkedRing4253_5229 : ReverseStar.ringCheck adjRow4253 orders4253_5229 = true := by decide +kernel
+noncomputable def orders4254_5230 : Rules.Star.Rows := [[1, 2, 19, 15, 18, 16, 17], [6, 7, 22, 18, 14, 19, 20], [11, 12, 24, 17, 14, 18, 21], [0, 1, 14, 16, 24], [14, 15, 22, 23, 21, 16], [2, 3, 4, 20, 15, 14], [4, 5, 6, 15, 19], [9, 10, 11, 16, 18, 23], [7, 8, 23, 18, 15], [8, 9, 21, 18, 22], [0, 17, 16, 12, 13]]
+theorem checkedRing4254_5230 : ReverseStar.ringCheck adjRow4254 orders4254_5230 = true := by decide +kernel
+noncomputable def orders4255_5231 : Rules.Star.Rows := [[0, 1, 19, 17, 15, 24, 21], [10, 24, 14, 17, 16, 23, 22], [5, 6, 7, 23, 15, 17, 18], [14, 19, 20, 18, 16, 15], [3, 4, 5, 16, 17, 20], [1, 2, 20, 17, 14], [2, 3, 18, 17, 19], [0, 14, 24, 12, 13], [8, 9, 10, 15, 23], [7, 8, 22, 15, 16], [10, 11, 12, 21, 14, 15]]
+theorem checkedRing4255_5231 : ReverseStar.ringCheck adjRow4255 orders4255_5231 = true := by decide +kernel
+noncomputable def orders4257_5232 : Rules.Star.Rows := [[5, 6, 16, 17, 18, 19, 15], [3, 4, 5, 14, 19], [6, 7, 20, 17, 14], [11, 21, 18, 14, 16, 20, 23], [14, 17, 21, 24, 22, 19], [1, 2, 3, 15, 14, 18, 22], [7, 8, 9, 23, 17, 16], [11, 12, 24, 18, 17], [0, 1, 19, 18, 24, 13], [9, 10, 11, 17, 20], [12, 13, 22, 18, 21]]
+theorem checkedRing4257_5232 : ReverseStar.ringCheck adjRow4257 orders4257_5232 = true := by decide +kernel
+noncomputable def orders4258_5233 : Rules.Star.Rows := [[5, 6, 7, 18, 15, 16, 17], [0, 16, 14, 18, 20, 19, 22], [0, 1, 2, 21, 17, 14, 15], [4, 5, 14, 16, 21], [7, 8, 9, 20, 15, 14], [15, 20, 23, 24, 22], [9, 23, 19, 15, 18], [2, 3, 4, 17, 16], [0, 15, 19, 24, 12, 13], [9, 10, 24, 19, 20], [10, 11, 12, 22, 19, 23]]
+theorem checkedRing4258_5233 : ReverseStar.ringCheck adjRow4258 orders4258_5233 = true := by decide +kernel
+noncomputable def orders4259_5234 : Rules.Star.Rows := [[3, 4, 17, 16, 15, 19, 18], [9, 19, 14, 16, 20], [14, 17, 21, 20, 15], [4, 5, 6, 21, 16, 14], [1, 2, 3, 14, 19, 22, 23], [9, 10, 24, 22, 18, 14, 15], [8, 9, 15, 16, 21], [6, 7, 8, 20, 16, 17], [12, 13, 23, 18, 19, 24], [0, 1, 18, 22, 13], [10, 11, 12, 22, 19]]
+theorem checkedRing4259_5234 : ReverseStar.ringCheck adjRow4259 orders4259_5234 = true := by decide +kernel
+noncomputable def orders4260_5235 : Rules.Star.Rows := [[7, 17, 16, 15, 20, 19, 18], [1, 20, 14, 16, 21], [3, 21, 15, 14, 17, 5, 4], [5, 16, 14, 7, 6], [7, 14, 19, 22, 9, 8], [14, 20, 23, 24, 22, 18], [0, 13, 23, 19, 14, 15, 1], [1, 15, 16, 3, 2], [9, 18, 19, 24, 11, 10], [12, 24, 19, 20, 13], [11, 22, 19, 23, 12]]
+theorem checkedRing4260_5235 : ReverseStar.ringCheck adjRow4260 orders4260_5235 = true := by decide +kernel
+noncomputable def orders4261_5236 : Rules.Star.Rows := [[9, 18, 17, 16, 15, 19, 21], [2, 3, 20, 19, 14, 16, 24], [0, 24, 15, 14, 17, 12, 13], [11, 12, 16, 14, 18], [9, 10, 11, 17, 14], [14, 15, 20, 22, 23, 21], [3, 4, 5, 22, 19, 15], [7, 8, 9, 14, 19, 23], [5, 6, 23, 19, 20], [6, 7, 21, 19, 22], [0, 1, 2, 15, 16]]
+theorem checkedRing4261_5236 : ReverseStar.ringCheck adjRow4261 orders4261_5236 = true := by decide +kernel
+noncomputable def orders4262_5237 : Rules.Star.Rows := [[4, 20, 17, 18, 16, 15, 21], [0, 1, 2, 21, 14, 16, 22], [10, 23, 22, 15, 14, 18, 24], [6, 7, 19, 18, 14, 20], [14, 17, 19, 24, 16], [7, 8, 24, 18, 17], [4, 5, 6, 17, 14], [2, 3, 4, 14, 15], [0, 15, 16, 23, 12, 13], [10, 11, 12, 22, 16], [8, 9, 10, 16, 18, 19]]
+theorem checkedRing4262_5237 : ReverseStar.ringCheck adjRow4262 orders4262_5237 = true := by decide +kernel
+noncomputable def orders4263_5238 : Rules.Star.Rows := [[5, 6, 15, 19, 18, 17, 16], [6, 7, 8, 19, 14], [3, 4, 5, 14, 17, 20], [1, 20, 16, 14, 18, 21], [14, 19, 22, 24, 23, 21, 17], [8, 9, 10, 22, 18, 14, 15], [1, 2, 3, 16, 17], [0, 1, 17, 18, 23, 13], [10, 11, 24, 18, 19], [12, 13, 21, 18, 24], [11, 12, 23, 18, 22]]
+theorem checkedRing4263_5238 : ReverseStar.ringCheck adjRow4263 orders4263_5238 = true := by decide +kernel
+noncomputable def orders4264_5239 : Rules.Star.Rows := [[8, 21, 20, 15, 17, 16, 22], [2, 19, 17, 14, 20, 4, 3], [0, 24, 23, 22, 14, 17, 18], [14, 15, 19, 18, 16], [0, 16, 17, 19, 1], [1, 18, 17, 15, 2], [4, 15, 14, 21, 6, 5], [6, 20, 14, 8, 7], [8, 14, 16, 23, 10, 9], [10, 22, 16, 24, 12, 11], [0, 13, 12, 23, 16]]
+theorem checkedRing4264_5239 : ReverseStar.ringCheck adjRow4264 orders4264_5239 = true := by decide +kernel
+noncomputable def orders4265_5240 : Rules.Star.Rows := [[1, 16, 15, 20, 19, 18, 17], [14, 16, 21, 23, 20], [1, 2, 21, 15, 14], [0, 1, 14, 18, 22, 13], [9, 10, 24, 22, 17, 14, 19], [7, 8, 9, 18, 14, 20], [5, 6, 7, 19, 14, 15, 23], [2, 3, 23, 15, 16], [12, 13, 17, 18, 24], [3, 4, 5, 20, 15, 21], [10, 11, 12, 22, 18]]
+theorem checkedRing4265_5240 : ReverseStar.ringCheck adjRow4265 orders4265_5240 = true := by decide +kernel
+noncomputable def orders4266_5241 : Rules.Star.Rows := [[3, 16, 15, 20, 19, 18, 17], [14, 16, 21, 23, 20], [3, 4, 5, 21, 15, 14], [1, 2, 3, 14, 18, 22], [10, 11, 24, 22, 17, 14, 19], [9, 10, 18, 14, 20], [7, 8, 9, 19, 14, 15, 23], [5, 6, 23, 15, 16], [0, 1, 17, 18, 24, 13], [6, 7, 20, 15, 21], [11, 12, 13, 22, 18]]
+theorem checkedRing4266_5241 : ReverseStar.ringCheck adjRow4266 orders4266_5241 = true := by decide +kernel
+noncomputable def orders4267_5242 : Rules.Star.Rows := [[0, 1, 18, 16, 15, 22], [11, 23, 22, 14, 16, 17, 24], [14, 18, 19, 20, 21, 17, 15], [7, 8, 9, 24, 15, 16, 21], [1, 2, 19, 16, 14], [2, 3, 4, 20, 16, 18], [4, 5, 21, 16, 19], [5, 6, 7, 17, 16, 20], [0, 14, 15, 23, 13], [11, 12, 13, 22, 15], [9, 10, 11, 15, 17]]
+theorem checkedRing4267_5242 : ReverseStar.ringCheck adjRow4267 orders4267_5242 = true := by decide +kernel
+noncomputable def orders4268_5243 : Rules.Star.Rows := [[12, 13, 21, 20, 15, 16, 18], [6, 7, 8, 17, 16, 14, 20], [14, 15, 17, 19, 18], [8, 9, 10, 19, 16, 15], [11, 12, 14, 16, 19], [10, 11, 18, 16, 17], [5, 6, 15, 14, 21, 24], [0, 22, 23, 24, 20, 14, 13], [0, 1, 2, 23, 21], [2, 3, 24, 21, 22], [3, 4, 5, 20, 21, 23]]
+theorem checkedRing4268_5243 : ReverseStar.ringCheck adjRow4268 orders4268_5243 = true := by decide +kernel
+noncomputable def orders4269_5244 : Rules.Star.Rows := [[12, 13, 20, 15, 17, 18, 19], [14, 20, 23, 22, 21, 16, 17], [6, 7, 8, 17, 15, 21, 24], [8, 9, 18, 14, 15, 16], [9, 10, 19, 14, 17], [10, 11, 12, 14, 18], [0, 23, 15, 14, 13], [3, 4, 24, 16, 15, 22], [2, 3, 21, 15, 23], [0, 1, 2, 22, 15, 20], [4, 5, 6, 16, 21]]
+theorem checkedRing4269_5244 : ReverseStar.ringCheck adjRow4269 orders4269_5244 = true := by decide +kernel
+noncomputable def orders4270_5245 : Rules.Star.Rows := [[8, 9, 18, 17, 15, 22, 23], [3, 4, 22, 14, 17, 16, 20], [11, 12, 21, 20, 15, 17, 19], [14, 18, 19, 16, 15], [9, 10, 19, 17, 14], [10, 11, 16, 17, 18], [2, 3, 15, 16, 21, 24], [0, 24, 20, 16, 12, 13], [4, 5, 6, 23, 14, 15], [6, 7, 8, 14, 22], [0, 1, 2, 20, 21]]
+theorem checkedRing4270_5245 : ReverseStar.ringCheck adjRow4270 orders4270_5245 = true := by decide +kernel
+noncomputable def orders4271_5246 : Rules.Star.Rows := [[6, 7, 21, 15, 19, 16, 18], [14, 21, 22, 23, 24, 20, 19], [2, 3, 4, 18, 14, 19, 17], [0, 1, 2, 16, 19], [4, 5, 6, 14, 16], [0, 17, 16, 14, 15, 20], [0, 19, 15, 24, 13], [7, 8, 9, 22, 15, 14], [9, 10, 11, 23, 15, 21], [11, 12, 24, 15, 22], [12, 13, 20, 15, 23]]
+theorem checkedRing4271_5246 : ReverseStar.ringCheck adjRow4271 orders4271_5246 = true := by decide +kernel
+noncomputable def orders4272_5247 : Rules.Star.Rows := [[15, 16, 17, 18, 19, 20, 21], [1, 16, 14, 21, 23], [1, 2, 17, 14, 15], [2, 3, 18, 14, 16], [3, 4, 22, 19, 14, 17], [6, 7, 8, 20, 14, 18, 22], [8, 9, 10, 21, 14, 19], [10, 11, 24, 23, 15, 14, 20], [4, 5, 6, 19, 18], [0, 1, 15, 21, 24, 13], [11, 12, 13, 23, 21]]
+theorem checkedRing4272_5247 : ReverseStar.ringCheck adjRow4272 orders4272_5247 = true := by decide +kernel
+noncomputable def orders4273_5248 : Rules.Star.Rows := [[11, 12, 18, 16, 17, 15, 20], [7, 8, 9, 20, 14, 17, 19], [14, 18, 22, 23, 24, 21, 17], [5, 19, 15, 14, 16, 21], [0, 22, 16, 14, 12, 13], [5, 6, 7, 15, 17], [9, 10, 11, 14, 15], [3, 4, 5, 17, 16, 24], [0, 1, 23, 16, 18], [1, 2, 24, 16, 22], [2, 3, 21, 16, 23]]
+theorem checkedRing4273_5248 : ReverseStar.ringCheck adjRow4273 orders4273_5248 = true := by decide +kernel
+noncomputable def orders4274_5249 : Rules.Star.Rows := [[2, 3, 17, 16, 15, 19, 18], [14, 16, 20, 22, 19], [5, 6, 7, 20, 15, 14, 17], [3, 4, 5, 16, 14], [1, 2, 14, 19, 21, 23], [10, 24, 21, 18, 14, 15, 22], [7, 8, 9, 22, 15, 16], [12, 13, 23, 18, 19, 24], [9, 10, 19, 15, 20], [0, 1, 18, 21, 13], [10, 11, 12, 21, 19]]
+theorem checkedRing4274_5249 : ReverseStar.ringCheck adjRow4274 orders4274_5249 = true := by decide +kernel
+noncomputable def orders4275_5250 : Rules.Star.Rows := [[1, 2, 23, 22, 15, 17, 19], [5, 6, 24, 16, 17, 14, 22], [10, 11, 18, 17, 15, 24, 21], [14, 15, 16, 18, 20, 19], [11, 12, 13, 20, 17, 16], [0, 1, 14, 17, 20], [0, 19, 17, 18, 13], [8, 9, 10, 16, 24], [4, 5, 15, 14, 23], [2, 3, 4, 22, 14], [6, 7, 8, 21, 16, 15]]
+theorem checkedRing4275_5250 : ReverseStar.ringCheck adjRow4275 orders4275_5250 = true := by decide +kernel
+noncomputable def orders4276_5251 : Rules.Star.Rows := [[1, 2, 15, 19, 18, 17, 16], [2, 3, 4, 19, 14], [0, 1, 14, 17, 20, 13], [14, 18, 21, 24, 23, 20, 16], [8, 21, 17, 14, 19, 22], [4, 5, 6, 22, 18, 14, 15], [12, 13, 16, 17, 23], [8, 9, 24, 17, 18], [6, 7, 8, 18, 19], [11, 12, 20, 17, 24], [9, 10, 11, 23, 17, 21]]
+theorem checkedRing4276_5251 : ReverseStar.ringCheck adjRow4276 orders4276_5251 = true := by decide +kernel
+noncomputable def orders4278_5252 : Rules.Star.Rows := [[3, 4, 19, 15, 16, 17, 18], [14, 19, 22, 20, 16], [10, 11, 17, 14, 15, 20], [11, 12, 21, 18, 14, 16], [1, 2, 3, 14, 17, 21, 23], [4, 5, 6, 24, 22, 15, 14], [9, 10, 16, 15, 22], [12, 13, 23, 18, 17], [8, 9, 20, 15, 19, 24], [0, 1, 18, 21, 13], [6, 7, 8, 22, 19]]
+theorem checkedRing4278_5252 : ReverseStar.ringCheck adjRow4278 orders4278_5252 = true := by decide +kernel
+noncomputable def orders4279_5253 : Rules.Star.Rows := [[3, 4, 16, 17, 18, 19, 15], [1, 2, 3, 14, 19], [4, 5, 20, 17, 14], [9, 21, 18, 14, 16, 20, 23], [14, 17, 21, 24, 22, 19], [0, 1, 15, 14, 18, 22, 13], [5, 6, 7, 23, 17, 16], [9, 10, 11, 24, 18, 17], [12, 13, 19, 18, 24], [7, 8, 9, 17, 20], [11, 12, 22, 18, 21]]
+theorem checkedRing4279_5253 : ReverseStar.ringCheck adjRow4279 orders4279_5253 = true := by decide +kernel
+noncomputable def orders4280_5254 : Rules.Star.Rows := [[13, 16, 15, 20, 19, 18, 17], [14, 16, 21, 24, 20], [12, 21, 15, 14, 13], [0, 13, 14, 18, 22, 1], [3, 22, 17, 14, 19, 23, 4], [6, 23, 18, 14, 20, 7], [7, 19, 14, 15, 24, 9, 8], [11, 24, 15, 16, 12], [1, 17, 18, 3, 2], [4, 18, 19, 6, 5], [9, 20, 15, 21, 11, 10]]
+theorem checkedRing4280_5254 : ReverseStar.ringCheck adjRow4280 orders4280_5254 = true := by decide +kernel
+noncomputable def orders4281_5255 : Rules.Star.Rows := [[8, 16, 15, 20, 19, 18, 17], [14, 16, 21, 23, 20], [7, 21, 15, 14, 8], [8, 14, 18, 10, 9], [10, 17, 14, 19, 22, 24, 11], [1, 22, 18, 14, 20, 2], [2, 19, 14, 15, 23, 4, 3], [6, 23, 15, 16, 7], [0, 13, 24, 18, 19, 1], [4, 20, 15, 21, 6, 5], [11, 18, 22, 13, 12]]
+theorem checkedRing4281_5255 : ReverseStar.ringCheck adjRow4281 orders4281_5255 = true := by decide +kernel
+noncomputable def orders4282_5256 : Rules.Star.Rows := [[5, 6, 19, 18, 17, 16, 15], [3, 4, 5, 14, 16], [3, 15, 14, 17, 20, 23], [12, 13, 20, 16, 14, 18, 21], [14, 19, 22, 21, 17], [6, 7, 8, 24, 22, 18, 14], [0, 1, 23, 16, 17, 13], [11, 12, 17, 18, 22], [10, 11, 21, 18, 19, 24], [1, 2, 3, 16, 20], [8, 9, 10, 22, 19]]
+theorem checkedRing4282_5256 : ReverseStar.ringCheck adjRow4282 orders4282_5256 = true := by decide +kernel
+noncomputable def orders4283_5257 : Rules.Star.Rows := [[9, 10, 18, 19, 15, 16, 17], [14, 19, 22, 20, 16], [6, 7, 17, 14, 15, 20, 23], [7, 8, 9, 14, 16], [10, 11, 24, 21, 19, 14], [1, 2, 22, 15, 14, 18, 21], [3, 4, 23, 16, 15, 22], [0, 1, 19, 18, 24, 13], [2, 3, 20, 15, 19], [4, 5, 6, 16, 20], [11, 12, 13, 21, 18]]
+theorem checkedRing4283_5257 : ReverseStar.ringCheck adjRow4283 orders4283_5257 = true := by decide +kernel
+noncomputable def orders4284_5258 : Rules.Star.Rows := [[1, 16, 15, 20, 19, 18, 17], [14, 16, 21, 24, 20], [0, 13, 21, 15, 14, 1], [1, 14, 18, 22, 3, 2], [5, 22, 17, 14, 19, 23, 6], [8, 23, 18, 14, 20, 9], [9, 19, 14, 15, 24, 11, 10], [12, 24, 15, 16, 13], [3, 17, 18, 5, 4], [6, 18, 19, 8, 7], [11, 20, 15, 21, 12]]
+theorem checkedRing4284_5258 : ReverseStar.ringCheck adjRow4284 orders4284_5258 = true := by decide +kernel
+noncomputable def orders4286_5259 : Rules.Star.Rows := [[4, 5, 19, 15, 16, 17, 18], [14, 19, 22, 20, 16], [11, 12, 17, 14, 15, 20], [12, 13, 23, 21, 18, 14, 16], [2, 3, 4, 14, 17, 21], [5, 6, 7, 24, 22, 15, 14], [10, 11, 16, 15, 22], [1, 2, 18, 17, 23], [9, 10, 20, 15, 19, 24], [0, 1, 21, 17, 13], [7, 8, 9, 22, 19]]
+theorem checkedRing4286_5259 : ReverseStar.ringCheck adjRow4286 orders4286_5259 = true := by decide +kernel
+noncomputable def orders4287_5260 : Rules.Star.Rows := [[5, 21, 20, 15, 17, 16, 22], [9, 10, 11, 19, 17, 14, 20], [0, 24, 23, 22, 14, 17, 18], [14, 15, 19, 18, 16], [0, 16, 17, 19, 13], [11, 12, 13, 18, 17, 15], [7, 8, 9, 15, 14, 21], [5, 6, 7, 20, 14], [3, 4, 5, 14, 16, 23], [2, 3, 22, 16, 24], [0, 1, 2, 23, 16]]
+theorem checkedRing4287_5260 : ReverseStar.ringCheck adjRow4287 orders4287_5260 = true := by decide +kernel
+end DFlat.Cartwheel.Cover

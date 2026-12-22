@@ -1,0 +1,17 @@
+import QuickGroup7_0
+import QuickGroup7_22
+import QuickGroup7_39
+import QuickGroup7_80
+import QuickGroup7_101
+import QuickGroup7_116
+import QuickGroup7_149
+import QuickGroup7_164
+import QuickGroup7_203
+import QuickGroup7_278
+
+namespace DFlat.Flat
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+theorem grouped7 : Reports Cartwheel.packs7 :=
+  (Reports.join (Reports.join (Reports.join (Reports.join (Reports.join (Reports.join report7_0 (Reports.join report7_2 report7_4)) (Reports.join (Reports.join report7_6 report7_7) (Reports.join report7_8 report7_10))) (Reports.join (Reports.join (Reports.join report7_15 report7_17) (Reports.join report7_19 report7_20)) (Reports.join (Reports.join report7_21 report7_22) (Reports.join report7_23 report7_24)))) (Reports.join (Reports.join (Reports.join report7_26 (Reports.join report7_31 report7_32)) (Reports.join (Reports.join report7_33 report7_34) (Reports.join report7_35 report7_36))) (Reports.join (Reports.join (Reports.join report7_37 report7_38) (Reports.join report7_39 report7_41)) (Reports.join (Reports.join report7_46 report7_48) (Reports.join report7_50 report7_52))))) (Reports.join (Reports.join (Reports.join (Reports.join report7_54 (Reports.join report7_56 report7_76)) (Reports.join (Reports.join report7_77 report7_78) (Reports.join report7_79 report7_80))) (Reports.join (Reports.join (Reports.join report7_82 report7_87) (Reports.join report7_88 report7_90)) (Reports.join (Reports.join report7_91 report7_92) (Reports.join report7_93 report7_94)))) (Reports.join (Reports.join (Reports.join report7_95 (Reports.join report7_96 report7_100)) (Reports.join (Reports.join report7_101 report7_102) (Reports.join report7_103 report7_104))) (Reports.join (Reports.join (Reports.join report7_105 report7_106) (Reports.join report7_107 report7_108)) (Reports.join (Reports.join report7_109 report7_110) (Reports.join report7_114 report7_115)))))) (Reports.join (Reports.join (Reports.join (Reports.join (Reports.join report7_116 (Reports.join report7_117 report7_118)) (Reports.join (Reports.join report7_119 report7_120) (Reports.join report7_122 report7_140))) (Reports.join (Reports.join (Reports.join report7_141 report7_142) (Reports.join report7_143 report7_144)) (Reports.join (Reports.join report7_148 report7_149) (Reports.join report7_150 report7_151)))) (Reports.join (Reports.join (Reports.join report7_152 (Reports.join report7_153 report7_154)) (Reports.join (Reports.join report7_155 report7_156) (Reports.join report7_160 report7_161))) (Reports.join (Reports.join (Reports.join report7_162 report7_163) (Reports.join report7_164 report7_165)) (Reports.join (Reports.join report7_166 report7_172) (Reports.join report7_173 report7_174))))) (Reports.join (Reports.join (Reports.join (Reports.join report7_176 (Reports.join report7_178 report7_195)) (Reports.join (Reports.join report7_200 report7_201) (Reports.join report7_202 report7_203))) (Reports.join (Reports.join (Reports.join report7_204 report7_209) (Reports.join report7_211 report7_212)) (Reports.join (Reports.join report7_215 report7_221) (Reports.join report7_224 report7_256)))) (Reports.join (Reports.join (Reports.join report7_275 (Reports.join report7_276 report7_277)) (Reports.join (Reports.join report7_278 report7_279) (Reports.join report7_281 report7_282))) (Reports.join (Reports.join (Reports.join report7_283 report7_284) (Reports.join report7_288 report7_298)) (Reports.join (Reports.join report7_302 report7_307) (Reports.join report7_317 report7_324)))))))
+end DFlat.Flat

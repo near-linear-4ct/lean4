@@ -1,0 +1,87 @@
+import Load
+import Advance
+set_option Elab.async false
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+namespace Wires9
+noncomputable def cnv0 : Nat := routingMask% conversion 9 0
+noncomputable def cnv1 : Nat := routingMask% conversion 9 1
+noncomputable def cnv2 : Nat := routingMask% conversion 9 2
+noncomputable def cnv3 : Nat := routingMask% conversion 9 3
+noncomputable def cnv4 : Nat := routingMask% conversion 9 4
+noncomputable def cnv5 : Nat := routingMask% conversion 9 5
+noncomputable def cnv6 : Nat := routingMask% conversion 9 6
+noncomputable def cnv7 : Nat := routingMask% conversion 9 7
+noncomputable def cnv8 : Nat := routingMask% conversion 9 8
+noncomputable def cnv9 : Nat := routingMask% conversion 9 9
+noncomputable def cnv10 : Nat := routingMask% conversion 9 10
+noncomputable def cnv11 : Nat := routingMask% conversion 9 11
+noncomputable def cnv12 : Nat := routingMask% conversion 9 12
+noncomputable def cnv13 : Nat := routingMask% conversion 9 13
+noncomputable def cnv14 : Nat := routingMask% conversion 9 14
+noncomputable def cnv15 : Nat := routingMask% conversion 9 15
+noncomputable def cnv16 : Nat := routingMask% conversion 9 16
+noncomputable def cnv17 : Nat := routingMask% conversion 9 17
+noncomputable def cnv18 : Nat := routingMask% conversion 9 18
+noncomputable def cnv19 : Nat := routingMask% conversion 9 19
+noncomputable def cnv20 : Nat := routingMask% conversion 9 20
+noncomputable def cnv21 : Nat := routingMask% conversion 9 21
+noncomputable def cnv22 : Nat := routingMask% conversion 9 22
+noncomputable def cnv23 : Nat := routingMask% conversion 9 23
+noncomputable def cnv24 : Nat := routingMask% conversion 9 24
+noncomputable def cnv : List Probe.Layer := [(4096, cnv0), (2048, cnv1), (1024, cnv2), (512, cnv3), (256, cnv4), (128, cnv5), (64, cnv6), (32, cnv7), (16, cnv8), (8, cnv9), (4, cnv10), (2, cnv11), (1, cnv12), (2, cnv13), (4, cnv14), (8, cnv15), (16, cnv16), (32, cnv17), (64, cnv18), (128, cnv19), (256, cnv20), (512, cnv21), (1024, cnv22), (2048, cnv23), (4096, cnv24)]
+noncomputable def net0 : Nat := routingMask% permutation 9 0
+noncomputable def net1 : Nat := routingMask% permutation 9 1
+noncomputable def net2 : Nat := routingMask% permutation 9 2
+noncomputable def net3 : Nat := routingMask% permutation 9 3
+noncomputable def net4 : Nat := routingMask% permutation 9 4
+noncomputable def net5 : Nat := routingMask% permutation 9 5
+noncomputable def net6 : Nat := routingMask% permutation 9 6
+noncomputable def net7 : Nat := routingMask% permutation 9 7
+noncomputable def net8 : Nat := routingMask% permutation 9 8
+noncomputable def net9 : Nat := routingMask% permutation 9 9
+noncomputable def net10 : Nat := routingMask% permutation 9 10
+noncomputable def net11 : Nat := routingMask% permutation 9 11
+noncomputable def net12 : Nat := routingMask% permutation 9 12
+noncomputable def net13 : Nat := routingMask% permutation 9 13
+noncomputable def net14 : Nat := routingMask% permutation 9 14
+noncomputable def net15 : Nat := routingMask% permutation 9 15
+noncomputable def net16 : Nat := routingMask% permutation 9 16
+noncomputable def net17 : Nat := routingMask% permutation 9 17
+noncomputable def net18 : Nat := routingMask% permutation 9 18
+noncomputable def net19 : Nat := routingMask% permutation 9 19
+noncomputable def net20 : Nat := routingMask% permutation 9 20
+noncomputable def net21 : Nat := routingMask% permutation 9 21
+noncomputable def net22 : Nat := routingMask% permutation 9 22
+noncomputable def net23 : Nat := routingMask% permutation 9 23
+noncomputable def net24 : Nat := routingMask% permutation 9 24
+noncomputable def net : List Probe.Layer := [(4096, net0), (2048, net1), (1024, net2), (512, net3), (256, net4), (128, net5), (64, net6), (32, net7), (16, net8), (8, net9), (4, net10), (2, net11), (1, net12), (2, net13), (4, net14), (8, net15), (16, net16), (32, net17), (64, net18), (128, net19), (256, net20), (512, net21), (1024, net22), (2048, net23), (4096, net24)]
+noncomputable def col0_1 : Nat := routingPlane% 9 0 1
+noncomputable def col1_1 : Nat := routingPlane% 9 1 1
+noncomputable def col2_1 : Nat := routingPlane% 9 2 1
+noncomputable def col3_1 : Nat := routingPlane% 9 3 1
+noncomputable def col4_1 : Nat := routingPlane% 9 4 1
+noncomputable def col5_1 : Nat := routingPlane% 9 5 1
+noncomputable def col6_1 : Nat := routingPlane% 9 6 1
+noncomputable def col7_1 : Nat := routingPlane% 9 7 1
+noncomputable def col8_1 : Nat := routingPlane% 9 8 1
+noncomputable def col0_2 : Nat := routingPlane% 9 0 2
+noncomputable def col1_2 : Nat := routingPlane% 9 1 2
+noncomputable def col2_2 : Nat := routingPlane% 9 2 2
+noncomputable def col3_2 : Nat := routingPlane% 9 3 2
+noncomputable def col4_2 : Nat := routingPlane% 9 4 2
+noncomputable def col5_2 : Nat := routingPlane% 9 5 2
+noncomputable def col6_2 : Nat := routingPlane% 9 6 2
+noncomputable def col7_2 : Nat := routingPlane% 9 7 2
+noncomputable def col8_2 : Nat := routingPlane% 9 8 2
+noncomputable def col0 := (col0_1,col0_2)
+noncomputable def col1 := (col1_1,col1_2)
+noncomputable def col2 := (col2_1,col2_2)
+noncomputable def col3 := (col3_1,col3_2)
+noncomputable def col4 := (col4_1,col4_2)
+noncomputable def col5 := (col5_1,col5_2)
+noncomputable def col6 := (col6_1,col6_2)
+noncomputable def col7 := (col7_1,col7_2)
+noncomputable def col8 := (col8_1,col8_2)
+noncomputable def cs := [col0, col1, col2, col3, col4, col5, col6, col7, col8]
+end Wires9

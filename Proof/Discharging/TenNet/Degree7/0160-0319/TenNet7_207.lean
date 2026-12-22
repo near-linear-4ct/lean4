@@ -1,0 +1,49 @@
+import TenRequests
+import DFlat.Cartwheel.TenLedger
+import DFlat.Cartwheel.AllWords7
+import NineAsksPack7_6
+
+namespace DFlat.Cartwheel
+open Tree Tree.Packet
+set_option maxHeartbeats 0
+set_option maxRecDepth 300000
+set_option Elab.async false
+
+private theorem k7_207_0 : manyTenRequests ledger ((pack7_207.zip asks7_207).drop 0) [
+  0x0,
+  0x0,
+  0x0,
+  0x7e793200a58531393500000000853936000079000000a7492521a58500a621a5857939357d,
+  0x0,
+  0x0,
+  0x0,
+  0x0,
+  0x0,
+  0x0,
+  0x0,
+  0x0,
+  0x0,
+  0x0,
+  0x0,
+  0x890039,
+  0x0,
+  0x0,
+  0x0,
+  0x39,
+  0x0,
+  0x0,
+  0x0,
+  0xa82136853a00bd3679320000b4213a00b78500b421b6853ab37936310000a73a8500b56d00b56da73a85b179320000b43a21ae6daf85b27aa5793135000000b879bc6d21320000bd79320000ab7921000000bb4925bc6d21bd793286a685360000aa79a9862100b97ab56d0000bb4925a986b97ab56d21b17932a6853500a685ad6dac2100ad6dac21ba86a685b37936b0353139,
+  0x36b239896d0000000085b1392d6d000085b439aa6d7a350000000036893a00b38939a86d0000b5893aad85b039a86d35793200000036ab398900000036ab3989a52d6d000085ac3900b685ac396d00ae85ac39a96d7a35000000b736893a00af36ab8939a76da6357931,
+  0xa5793531,
+  0x0,
+  0xa685213a00a5850000a74925a5852139,
+  0x3989006d7d32790000003989000039000035a539897931,
+  0x0,
+  0x0,
+  0x0] = true := by decide +kernel
+
+theorem verified7_207 : Complete ledger (pack7_207.zip asks7_207) :=
+    (severalTenRequests k7_207_0
+    (endOf ledger))
+end DFlat.Cartwheel

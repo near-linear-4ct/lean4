@@ -1,0 +1,49 @@
+import At0_18_0
+import At0_18_1
+import At0_18_2
+import At0_18_3
+import At0_18_4
+import At0_18_5
+import At0_18_6
+import At0_18_7
+import At0_18_8
+import At0_18_9
+import At0_18_10
+import At0_18_11
+import At0_18_12
+import At0_18_13
+import At0_18_14
+import At0_18_15
+import At0_18_16
+import At0_18_17
+import At0_18_18
+import At0_18_19
+import At0_18_20
+import At0_18_21
+import At0_18_22
+import At0_18_23
+import At0_18_24
+import At0_18_25
+import At0_18_26
+import At0_18_27
+import At0_18_28
+import At0_18_29
+import At0_18_30
+import At0_18_31
+import At0_18_32
+import At0_18_33
+import At0_18_34
+import At0_18_35
+import At0_18_36
+import At0_18_37
+import At0_18_38
+import At0_18_39
+import At0_18_40
+import At0_18_41
+import At0_18_42
+
+namespace DFlat.Flat
+set_option maxHeartbeats 0
+set_option maxRecDepth 150000
+theorem test0_18 : Stage tree0 (expand statesGroup18) out18 := concat (expand statesGroup18) out18 (a:=0) (b:=0) 48 1 block0_18_0 (concat (expand statesGroup18) out18 (a:=48) (b:=1) 48 0 block0_18_48 (concat (expand statesGroup18) out18 (a:=96) (b:=1) 48 2 block0_18_96 (concat (expand statesGroup18) out18 (a:=144) (b:=3) 48 0 block0_18_144 (concat (expand statesGroup18) out18 (a:=192) (b:=3) 48 0 block0_18_192 (concat (expand statesGroup18) out18 (a:=240) (b:=3) 48 0 block0_18_240 (concat (expand statesGroup18) out18 (a:=288) (b:=3) 48 0 block0_18_288 (concat (expand statesGroup18) out18 (a:=336) (b:=3) 48 0 block0_18_336 (concat (expand statesGroup18) out18 (a:=384) (b:=3) 48 0 block0_18_384 (concat (expand statesGroup18) out18 (a:=432) (b:=3) 48 0 block0_18_432 (concat (expand statesGroup18) out18 (a:=480) (b:=3) 48 4 block0_18_480 (concat (expand statesGroup18) out18 (a:=528) (b:=7) 48 14 block0_18_528 (concat (expand statesGroup18) out18 (a:=576) (b:=21) 48 4 block0_18_576 (concat (expand statesGroup18) out18 (a:=624) (b:=25) 48 0 block0_18_624 (concat (expand statesGroup18) out18 (a:=672) (b:=25) 48 15 block0_18_672 (concat (expand statesGroup18) out18 (a:=720) (b:=40) 48 4 block0_18_720 (concat (expand statesGroup18) out18 (a:=768) (b:=44) 48 0 block0_18_768 (concat (expand statesGroup18) out18 (a:=816) (b:=44) 48 0 block0_18_816 (concat (expand statesGroup18) out18 (a:=864) (b:=44) 48 2 block0_18_864 (concat (expand statesGroup18) out18 (a:=912) (b:=46) 48 2 block0_18_912 (concat (expand statesGroup18) out18 (a:=960) (b:=48) 48 17 block0_18_960 (concat (expand statesGroup18) out18 (a:=1008) (b:=65) 48 3 block0_18_1008 (concat (expand statesGroup18) out18 (a:=1056) (b:=68) 48 10 block0_18_1056 (concat (expand statesGroup18) out18 (a:=1104) (b:=78) 48 0 block0_18_1104 (concat (expand statesGroup18) out18 (a:=1152) (b:=78) 48 1 block0_18_1152 (concat (expand statesGroup18) out18 (a:=1200) (b:=79) 48 4 block0_18_1200 (concat (expand statesGroup18) out18 (a:=1248) (b:=83) 48 0 block0_18_1248 (concat (expand statesGroup18) out18 (a:=1296) (b:=83) 48 0 block0_18_1296 (concat (expand statesGroup18) out18 (a:=1344) (b:=83) 48 0 block0_18_1344 (concat (expand statesGroup18) out18 (a:=1392) (b:=83) 48 0 block0_18_1392 (concat (expand statesGroup18) out18 (a:=1440) (b:=83) 48 0 block0_18_1440 (concat (expand statesGroup18) out18 (a:=1488) (b:=83) 48 0 block0_18_1488 (concat (expand statesGroup18) out18 (a:=1536) (b:=83) 48 0 block0_18_1536 (concat (expand statesGroup18) out18 (a:=1584) (b:=83) 48 4 block0_18_1584 (concat (expand statesGroup18) out18 (a:=1632) (b:=87) 48 3 block0_18_1632 (concat (expand statesGroup18) out18 (a:=1680) (b:=90) 48 0 block0_18_1680 (concat (expand statesGroup18) out18 (a:=1728) (b:=90) 48 0 block0_18_1728 (concat (expand statesGroup18) out18 (a:=1776) (b:=90) 48 10 block0_18_1776 (concat (expand statesGroup18) out18 (a:=1824) (b:=100) 48 13 block0_18_1824 (concat (expand statesGroup18) out18 (a:=1872) (b:=113) 48 0 block0_18_1872 (concat (expand statesGroup18) out18 (a:=1920) (b:=113) 48 4 block0_18_1920 (concat (expand statesGroup18) out18 (a:=1968) (b:=117) 48 3 block0_18_1968 (concat (expand statesGroup18) out18 (a:=2016) (b:=120) 48 4 block0_18_2016 (concat (expand statesGroup18) out18 (a:=2064) (b:=124) 48 5 block0_18_2064 (concat (expand statesGroup18) out18 (a:=2112) (b:=129) 48 12 block0_18_2112 (concat (expand statesGroup18) out18 (a:=2160) (b:=141) 48 0 block0_18_2160 (concat (expand statesGroup18) out18 (a:=2208) (b:=141) 48 0 block0_18_2208 (concat (expand statesGroup18) out18 (a:=2256) (b:=141) 48 0 block0_18_2256 (concat (expand statesGroup18) out18 (a:=2304) (b:=141) 48 4 block0_18_2304 (concat (expand statesGroup18) out18 (a:=2352) (b:=145) 48 11 block0_18_2352 (concat (expand statesGroup18) out18 (a:=2400) (b:=156) 48 7 block0_18_2400 (concat (expand statesGroup18) out18 (a:=2448) (b:=163) 48 8 block0_18_2448 (concat (expand statesGroup18) out18 (a:=2496) (b:=171) 48 4 block0_18_2496 (concat (expand statesGroup18) out18 (a:=2544) (b:=175) 48 0 block0_18_2544 (concat (expand statesGroup18) out18 (a:=2592) (b:=175) 48 5 block0_18_2592 (concat (expand statesGroup18) out18 (a:=2640) (b:=180) 48 0 block0_18_2640 (concat (expand statesGroup18) out18 (a:=2688) (b:=180) 48 2 block0_18_2688 (concat (expand statesGroup18) out18 (a:=2736) (b:=182) 48 0 block0_18_2736 (concat (expand statesGroup18) out18 (a:=2784) (b:=182) 48 2 block0_18_2784 (concat (expand statesGroup18) out18 (a:=2832) (b:=184) 48 5 block0_18_2832 (concat (expand statesGroup18) out18 (a:=2880) (b:=189) 48 23 block0_18_2880 (concat (expand statesGroup18) out18 (a:=2928) (b:=212) 48 12 block0_18_2928 (concat (expand statesGroup18) out18 (a:=2976) (b:=224) 48 3 block0_18_2976 (concat (expand statesGroup18) out18 (a:=3024) (b:=227) 48 6 block0_18_3024 (concat (expand statesGroup18) out18 (a:=3072) (b:=233) 48 3 block0_18_3072 (concat (expand statesGroup18) out18 (a:=3120) (b:=236) 48 3 block0_18_3120 (concat (expand statesGroup18) out18 (a:=3168) (b:=239) 48 0 block0_18_3168 (concat (expand statesGroup18) out18 (a:=3216) (b:=239) 48 0 block0_18_3216 (concat (expand statesGroup18) out18 (a:=3264) (b:=239) 48 0 block0_18_3264 (concat (expand statesGroup18) out18 (a:=3312) (b:=239) 48 0 block0_18_3312 (concat (expand statesGroup18) out18 (a:=3360) (b:=239) 48 2 block0_18_3360 (concat (expand statesGroup18) out18 (a:=3408) (b:=241) 48 7 block0_18_3408 (concat (expand statesGroup18) out18 (a:=3456) (b:=248) 48 2 block0_18_3456 (concat (expand statesGroup18) out18 (a:=3504) (b:=250) 48 5 block0_18_3504 (concat (expand statesGroup18) out18 (a:=3552) (b:=255) 48 2 block0_18_3552 (concat (expand statesGroup18) out18 (a:=3600) (b:=257) 48 0 block0_18_3600 (concat (expand statesGroup18) out18 (a:=3648) (b:=257) 48 5 block0_18_3648 (concat (expand statesGroup18) out18 (a:=3696) (b:=262) 48 10 block0_18_3696 (concat (expand statesGroup18) out18 (a:=3744) (b:=272) 48 8 block0_18_3744 (concat (expand statesGroup18) out18 (a:=3792) (b:=280) 48 0 block0_18_3792 (concat (expand statesGroup18) out18 (a:=3840) (b:=280) 48 2 block0_18_3840 (concat (expand statesGroup18) out18 (a:=3888) (b:=282) 48 2 block0_18_3888 (concat (expand statesGroup18) out18 (a:=3936) (b:=284) 48 4 block0_18_3936 (concat (expand statesGroup18) out18 (a:=3984) (b:=288) 48 4 block0_18_3984 (concat (expand statesGroup18) out18 (a:=4032) (b:=292) 48 2 block0_18_4032 (block0_18_4080)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+end DFlat.Flat
