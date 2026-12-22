@@ -35,10 +35,10 @@ Lean 4 formalization by Rintaro Matsuo.
 
 The linear-time planar embedding implementation builds on GraphMinor by MohammadTaghi Hajiaghayi and Mahdi JafariRaviz. [GraphMinor source](https://github.com/mahdi-jfri/GraphMinor/tree/6b9cb9ddc400e857e358d92034f1211eb2ca7bee)
 
-The reducible configuration catalogue and discharging rules come from the paper's supplementary repositories. [Configuration catalogue](https://github.com/near-linear-4ct/reducible-configurations/tree/c2ce7a96e35256201526e2abb51a39d04a588b53) · [Discharging rule source](https://github.com/near-linear-4ct/computer-checks/tree/6cb85666ce89cf8bd813132e4c5dd56053e367a5)
+The reducible configurations and discharging rules come from the paper's supplementary repositories. [Reducible configurations](https://github.com/near-linear-4ct/reducible-configurations/tree/c2ce7a96e35256201526e2abb51a39d04a588b53) · [Discharging rule source](https://github.com/near-linear-4ct/computer-checks/tree/6cb85666ce89cf8bd813132e4c5dd56053e367a5)
 
 ## License
 
 - Project code — [Apache License 2.0](LICENSE)
-- GraphMinor — [Apache License 2.0](https://github.com/mahdi-jfri/GraphMinor/blob/6b9cb9ddc400e857e358d92034f1211eb2ca7bee/LICENSE)
-- Configuration catalogue and discharging rules — [MIT License](LICENSE-MIT)
+- [GraphMinor](https://github.com/mahdi-jfri/GraphMinor/tree/6b9cb9ddc400e857e358d92034f1211eb2ca7bee) — [Apache License 2.0](https://github.com/mahdi-jfri/GraphMinor/blob/6b9cb9ddc400e857e358d92034f1211eb2ca7bee/LICENSE)
+- [Reducible configurations](https://github.com/near-linear-4ct/reducible-configurations/tree/c2ce7a96e35256201526e2abb51a39d04a588b53) and [discharging rules](https://github.com/near-linear-4ct/computer-checks/tree/6cb85666ce89cf8bd813132e4c5dd56053e367a5) — [MIT License](LICENSE-MIT)
