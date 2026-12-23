@@ -29,6 +29,16 @@ lake --no-cache build FourColoring:elabArts
 
 The build checks the main theorem and builds its dependencies from source. Set `LEAN_NUM_THREADS` to adjust build parallelism.
 
+Check the main theorem’s axiom dependencies after building:
+
+```sh
+printf '%s\n' 'import FourColoring' '#print axioms DFlat.Ram.planar_four_coloring_in_nlogn' | lake env lean --stdin
+```
+
+```text
+'DFlat.Ram.planar_four_coloring_in_nlogn' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
 ## Credit
 
 Lean 4 formalization by Rintaro Matsuo.
